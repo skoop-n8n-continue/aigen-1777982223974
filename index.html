@@ -1,31 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="manifest" href="./manifest.json">
-  <!-- skoop-live-runtime -->
-  <script src="./skoop-live.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Signage App</title>
+    <title>Robotic App</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <div class="content">
-            <h1>Welcome to the Digital Signage</h1>
-            <p>This content is designed to be displayed on a screen and does not require user interaction.</p>
-            <p>It will automatically adjust to fit the available space.</p>
-        </div>
-    </div>
-    <script src="script.js"></script>
-  <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', function () {
-        navigator.serviceWorker.register('./sw.js')
-          .then(function (reg) { console.log('[PWA] SW registered:', reg.scope); })
-          .catch(function (err) { console.warn('[PWA] SW registration failed:', err); });
-      });
-    }
-  </script>
+    <header>
+        <h1>Welcome to the Robotic Age</h1>
+        <p>Exploring the future of automation and artificial intelligence.</p>
+    </header>
+
+    <main>
+        <section class="robot-feature">
+            <h2>Advanced Robotics</h2>
+            <p>Discover the latest innovations in robotic design, AI integration, and autonomous systems.</p>
+            <img src="https://picsum.photos/seed/robotics/600/400" alt="Advanced robotics illustration">
+        </section>
+
+        <section class="robot-feature">
+            <h2>AI & Machine Learning</h2>
+            <p>Understand how machine learning is powering intelligent machines and shaping our world.</p>
+            <img src="https://picsum.photos/seed/ai/600/400" alt="AI and machine learning concept">
+        </section>
+
+        <section class="robot-feature">
+            <h2>Future of Automation</h2>
+            <p>See how automation is transforming industries and daily life.</p>
+            <img src="https://picsum.photos/seed/automation/600/400" alt="Automation in industry">
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Robotic Innovations Inc. All rights reserved.</p>
+    </footer>
 </body>
 </html>
